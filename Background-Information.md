@@ -68,9 +68,11 @@ The best method I have had to add a new form is to follow these steps:
 10. Select the three files that were just created 
 
 If there are errors or if the Designer View wont load for the form try the following:
-- 
 
-# Common Errors
+1. Switch to Folder view
+2. Delete `bin` folders from `RegScan` 
+   - You can also try deleting the `bin` folders from the other two projects (`BarCodeScanner` and `AppConfiguration`) but `RegScan` will be the most important. 
+3. Close and reopen Visual Studio
+4. Relaunch the app in debug mode
 
-## 
       
