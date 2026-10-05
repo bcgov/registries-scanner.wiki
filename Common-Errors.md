@@ -2,6 +2,14 @@
 
 Provides context for errors common to the application and development process. If new errors are encountered on a regular basis add them to the details below. 
 
+## Visual Studio
+
+### License Expiration
+
+The Enterprise and Professional versions of Visual Studio are only available on trial periods. If one of these versions are used their trial period can expire within 2-6 months. Because this application is open source and little to no team working on it actively the community version of Visual Studio can be used. 
+
+[Visual Studio Community Version](https://visualstudio.microsoft.com/vs/community/)
+
 ## Logs
 
 If errors are encountered in the published application there are two log files that can be reviewed for detailed information. These files should be accessible by any user on the workstation. These logs are saved based off of the `LogPath` environment variable - the folder locations listed below are based off this variable as a starting point. 
