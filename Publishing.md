@@ -4,7 +4,7 @@ The Scanning Application uses semantic versioning. To learn more about this styl
 - [Semantic Versioning Documentation](https://semver.org/)
 - [Microsoft Versioning Guide](https://learn.microsoft.com/en-us/dotnet/standard/library-guidance/versioning)
 
-> !NOTE
+> [!NOTE]
 > Microsoft versioning uses the form <MAJOR>.<MINOR>.<BUILD>.<REVISION>. To match semantic versioning use BUILD value as PATCH and ignore REVISION numbers.
 
 For information on using releases within GitHub see [Releases in a Repository](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
