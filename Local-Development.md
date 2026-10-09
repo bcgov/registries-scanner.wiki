@@ -1,10 +1,12 @@
 # Requirements
 
-1. Install Visual Studio 2022 locally.
+1. Install Visual Studio 2026 (Community Edition) locally.
    - Visual Studio has features for WinForm applications that Visual Studio Code and other IDEs do not provide. 
    - This Wiki and all documentation for this application will be rooted in Visual Studio. 
-   - Visual Studio 2026 will also work - but has a limit on the free trial length. 
-   - Download link - [Visual Studio 2022](https://visualstudio.microsoft.com/vs/older-downloads/#visual-studio-2022-and-other-products)
+   - Visual Studio 2022 and 2026 Professional and Enterprise will also work - but has a limit on the free trial length. 
+   - Download links
+     - [Visual Studio 2022](https://visualstudio.microsoft.com/vs/older-downloads/#visual-studio-2022-and-other-products)
+     - [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) 
    - Microsoft Learn - [Visual Studio Documentation](https://learn.microsoft.com/en-us/visualstudio/windows/?view=visualstudio)
 2. Some understanding of Windows Forms (WinForm)
    - [Windows Forms Overview](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/overview/)
