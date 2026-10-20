@@ -61,3 +61,11 @@ This is an annoying error. Because it is being hit on the driver level (lower th
    - Attempt to scan 
    - If it fails here someone in the office will have to unplug and replug the scanner in
    - Restart the workstation for good measure
+
+# Application Not Running
+
+If you have followed the steps in [Publishing](https://github.com/bcgov/registries-scanner/wiki/Publishing) and the application will not launch review the `app.config` file. 
+
+1. Review the `RegScan/App.config` file. 
+2. Ensure there are no child elements nested within the `<appSettings configSource="Sensitive.config">` element. 
+   - You can use the Git changes tab to review any changes that have been made. 
