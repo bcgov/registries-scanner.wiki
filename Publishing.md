@@ -11,6 +11,7 @@ For information on using releases within GitHub see [Releases in a Repository](h
 
 # Workflow
 
+The workflow is split into two streams - GitHub and and Visual Studio. 
 1. Prep a new release in GitHub
    1. https://github.com/bcgov/registries-scanner/releases
    2. Check to make sure no releases have been created and left in draft mode. 
@@ -31,20 +32,38 @@ For information on using releases within GitHub see [Releases in a Repository](h
    6. Save the Release as a Draft
 2. In Visual Studio
    1. Update Application Version Number
-      -  Open the Project `RegScan`s Properties
-      - Select the "Publish" tab
-      - Under Publish Version update the values as required
-   2. From `RegScan`s Properties -> Publish -> Publish Wizard or Visual Studios menu bar Build -> Publish
-   3. Use a local folder to save the published application to
-   4. "How will users install the application?"
-      - From a CS-ROM or DVD-ROM
-   5. "Where will the application check for updates?"
-      - The application will not check for updates
-   6. Review the information and select "Finish" when ready
-   7. Wait for the process to complete then continue with step 3.
-3. A file explorer should launch with the newly published application files
-   - Right click `setup.exe` 
-   - "Run as Administrator"
+      - Open the Project in Solution Explorer
+      - Open `RegScan/Properties/AssemblyInfo.cs`
+      - Update the lines at the very bottom for `AssemblyVersion` and `AssemblyFileVersion` 
+        - Match the version number here to the GitHub version number
+   2. Check manifest settings
+      - Open the Project `RegScan's` Properties
+      - Select the "Application" tab
+      - Ensure the "Manifest" drop down is set to "Create application without a manifest"
+   3. Switch to Release
+      - Change the dropdown at the top of the screen from `Debug` to `Release`
+      - Check that `x86` is selected and NOT `any CPU`
+   4. Clean and Build
+      - Right Click `Solution 'RegScan'` at the top of solution explorer
+      - Select 'Clean'
+        - Wait for process to finish
+      - Right Click `Solution 'RegScan'` at the top of solution explorer
+        - Select 'Rebuild'
+          - Wait for process to finish
+          - You may have to resolve errors before finalizing the release
+3. Find & Test the Release
+   - Open File Explorer
+   - Typically under `C:\Users\<USER>\source\repos\registries-scanner\RegScan\bin\x86\Release`
+     - Where <USER> is your IDIR
+   - Find `RegScan.exe`
+   - Try right clicking and `Run as Administrator`
+     - If the app does not open check [Common Errors - Application Not Running](https://github.com/bcgov/registries-scanner/wiki/Common-Errors#application-not-running) for troubleshooting ideas
+4. Placing onto Users Computers
+   - The entire `Release` folder is considered the release and can be copy pasted onto users computers
+     - Include all DLL, config, exe, ..., etc files are included
+   - A shortcut can be made of `RegScan.exe` 
+     - Or the `RegScan.exe` can be pinned to the users taskbar 
+   - The first time the app is run on a users computer it may need Admin approval to run
 
 
 # Versioning
